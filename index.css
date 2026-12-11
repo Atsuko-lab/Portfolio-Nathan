@@ -292,6 +292,12 @@ main {
     color: var(--accent-2);
 }
 
+.info-card-subtitle {
+    margin-top: 1.5rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid rgba(110,231,255,0.14);
+}
+
 .info-card p,
 .learning-card p,
 .article-box p {
